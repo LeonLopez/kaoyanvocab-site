@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>真题词透 — 20 秒产品宣传视频</title>
+  <style>
+    :root {
+      --bg: #faf5ea;
+      --card: #fffdf8;
+      --ink: #261f19;
+      --sub: #6b5e50;
+      --accent: #bf522e;
+      --border: #ebe2d2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 48px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+    .badge {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      background: #f5ebd9;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      text-align: center;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      font-size: 14px;
+      color: var(--sub);
+      text-align: center;
+      line-height: 1.5;
+    }
+    .player-card {
+      width: 100%;
+      background: #141210;
+      border-radius: 24px;
+      padding: 8px;
+      box-shadow: 0 20px 50px rgba(38, 31, 25, 0.18);
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 18px;
+      display: block;
+      background: #000;
+      object-fit: cover;
+    }
+    .actions {
+      width: 100%;
+      display: flex;
+      gap: 10px;
+    }
+    .btn {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 13px 16px;
+      border-radius: 14px;
+      transition: opacity 0.15s ease;
+    }
+    .btn:active { opacity: 0.78; }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .meta {
+      font-size: 12px;
+      color: var(--sub);
+      text-align: center;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">2010–2025 考研英语一 · 英语二</span>
+    <h1>真题词透 · 产品宣传视频</h1>
+    <p class="sub">1080×1920 竖屏高清 · 20 秒 · 含原创背景配乐（点击播放并打开声音）</p>
+
+    <div class="player-card">
+      <video controls playsinline preload="metadata" poster="promo_poster.jpg">
+        <source src="promo.mp4" type="video/mp4" />
+        你的浏览器不支持 HTML5 视频，请点击下方按钮直接下载 MP4。
+      </video>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="promo.mp4" download="kaoyanvocab_promo_9x16.mp4">下载高清 MP4</a>
+      <a class="btn btn-secondary" href="index.html">返回官网</a>
+    </div>
+
+    <p class="meta">
+      无开屏广告 · 纯离线可用 · 永久免费反查词典<br />
+      iPhone / iPad 原生支持 · App Store 搜索「真题词透」
+    </p>
+  </main>
+</body>
+</html>
